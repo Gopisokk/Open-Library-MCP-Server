@@ -1,13 +1,6 @@
-# MCP Open Library
-
-[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/8enSmith/mcp-open-library)](https://archestra.ai/mcp-catalog/8ensmith__mcp-open-library)
-[![smithery badge](https://smithery.ai/badge/@8enSmith/mcp-open-library)](https://smithery.ai/server/@8enSmith/mcp-open-library)
+# MCP Open Library Server
 
 A Model Context Protocol (MCP) server for the Open Library API that enables AI assistants to search for book and author information.
-
-<a href="https://glama.ai/mcp/servers/@8enSmith/mcp-open-library">
-  <img width="380" height="200" src="https://glama.ai/mcp/servers/@8enSmith/mcp-open-library/badge" alt="mcp-open-library MCP server" />
-</a>
 
 ## Overview
 
@@ -24,19 +17,11 @@ This project implements an MCP server that provides tools for AI assistants to i
 
 ## Installation
 
-### Installing via Smithery
-
-To install MCP Open Library for Claude Desktop automatically via [Smithery](https://smithery.ai/server/@8enSmith/mcp-open-library):
-
-```bash
-npx -y @smithery/cli install @8enSmith/mcp-open-library --client claude
-```
-
 ### Manual Installation
 ```bash
 # Clone the repository
-git clone https://github.com/8enSmith/mcp-open-library.git
-cd mcp-open-library
+git clone https://github.com/Gopisokk/Open-Library-MCP-Server.git
+cd Open-Library-MCP-Server
 
 # Install dependencies
 npm install
@@ -266,7 +251,15 @@ npm test
 
 Contributions are welcome! Please feel free to submit a pull request.
 
+## Credits
+
+This project is based on [mcp-open-library](https://github.com/8enSmith/mcp-open-library) by 8enSmith.
+
 ## Acknowledgments
 
 - [Open Library API](https://openlibrary.org/developers/api)
 - [Model Context Protocol](https://github.com/modelcontextprotocol/mcp)
+
+## Author
+
+Gopi - [GitHub](https://github.com/Gopisokk)
